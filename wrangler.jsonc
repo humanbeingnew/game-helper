@@ -6,8 +6,14 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
-    "run_worker_first": [
-      "/api/*"
-    ]
-  }
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "LEARNING_DB",
+      "database_name": "9man-acres-shared-learning",
+      "database_id": "c36e9d71-4d63-418b-b6d7-cd532fab3fd2",
+      "migrations_dir": "migrations"
+    }
+  ]
 }

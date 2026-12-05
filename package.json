@@ -1,12 +1,11 @@
 {
   "name": "9man-acres-ai-worker",
   "private": true,
-  "version": "4.0.0",
+  "version": "6.0.0",
   "scripts": {
     "deploy": "wrangler deploy",
-    "dev": "wrangler dev"
+    "dev": "wrangler dev",
+    "db:migrate:remote": "wrangler d1 execute 9man-acres-shared-learning --remote --file=./migrations/0001_device_learning.sql"
   },
-  "devDependencies": {
-    "wrangler": "^4.0.0"
-  }
+  "devDependencies": { "wrangler": "^4.0.0" }
 }
