@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b1424"><title>9만 에이커 | 인공지능 게임 분석</title>
 <style>
-:root{--bg:#0b1424;--panel:#121f33;--panel2:#172840;--line:#263b57;--text:#eaf1fa;--muted:#91a4bc;--blue:#65a9ff;--cyan:#65d4d1;--gold:#e8c47a;--red:#ff8585;--green:#79d6a6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -20%,#1d3a5e 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Noto Sans KR",sans-serif}.wrap{max-width:1180px;margin:auto;padding:28px 22px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#3476c7,#56c6c2);display:grid;place-items:center;font-weight:900;color:white;font-size:19px;box-shadow:0 8px 25px #2461a344}.brand h1{font-size:19px;margin:0;letter-spacing:-.4px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:#77879b}.dot.live{background:var(--green);box-shadow:0 0 12px #79d6a6}.hero{display:flex;justify-content:space-between;align-items:end;margin:0 0 20px;gap:20px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.8px}.hero h2{font-size:30px;line-height:1.2;margin:8px 0}.hero p{color:var(--muted);margin:0;max-width:620px}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#b9cbe0;font-size:12px;white-space:nowrap}.grid{display:grid;grid-template-columns:1.4fr .8fr;gap:18px}.panel{background:linear-gradient(180deg,#14243a,#101c2e);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 35px #0002}.panel h3{font-size:15px;margin:0 0 15px}.preview{height:330px;background:#08111e;border:1px solid #2a405b;border-radius:13px;display:grid;place-items:center;overflow:hidden;position:relative}.preview video{width:100%;height:100%;object-fit:contain;display:none}.empty{text-align:center;padding:20px;color:var(--muted)}.empty .screenicon{font-size:38px;margin-bottom:10px}.empty strong{display:block;color:#dce8f6;font-size:15px;margin-bottom:5px}.preview-tag{position:absolute;left:12px;top:12px;background:#07111dcc;border:1px solid #3b526c;border-radius:7px;padding:5px 8px;font-size:11px;color:#bcd0e6;display:none}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:750;cursor:pointer;font-size:13px;transition:.15s}.btn:disabled{opacity:.4;cursor:not-allowed}.primary{background:linear-gradient(135deg,#438ce0,#3976c5);color:white;box-shadow:0 7px 18px #347bc044}.secondary{background:#20334c;color:#dce9f8;border:1px solid #38516e}.danger{background:#492b37;color:#ffb5b5;border:1px solid #75414c}.hint{color:var(--muted);font-size:12px;margin:12px 0 0}.side{display:flex;flex-direction:column;gap:18px}.metric{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric div{padding:13px;border:1px solid var(--line);background:#0e1a2b;border-radius:12px}.metric small{color:var(--muted);display:block;font-size:11px}.metric b{font-size:22px;display:block;margin-top:4px;font-variant-numeric:tabular-nums}.bar{height:6px;background:#263b53;border-radius:8px;overflow:hidden;margin-top:12px}.bar span{height:100%;display:block;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0%;transition:width .3s}.feed{min-height:140px}.feedline{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #26384d;font-size:12px}.feedline:last-child{border:0}.time{color:var(--cyan);white-space:nowrap;font-variant-numeric:tabular-nums}.muted{color:var(--muted)}.results{margin-top:18px}.results-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.results-head h3{margin:0}.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.result-card{padding:15px;border-radius:12px;background:#0d1929;border:1px solid var(--line);min-height:112px}.result-card small{color:var(--muted);font-size:11px}.result-card b{display:block;margin:7px 0;font-size:15px}.result-card p{color:#a9bbd0;font-size:12px;margin:0}.full{grid-column:1/-1}.notice{margin-top:18px;padding:13px 15px;background:#18283b;border:1px solid #334b65;border-radius:12px;color:#a9bfd7;font-size:12px}.notice strong{color:#e3edf8}.hidden{display:none!important}footer{text-align:center;color:#637891;font-size:11px;margin-top:25px}@media(max-width:800px){.grid{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column}.result-grid{grid-template-columns:1fr 1fr}.preview{height:250px}}@media(max-width:500px){.wrap{padding:20px 13px 40px}.result-grid{grid-template-columns:1fr}.top{align-items:flex-start}.pill{display:none}.hero h2{font-size:25px}}
+:root{--bg:#0b1424;--panel:#121f33;--panel2:#172840;--line:#263b57;--text:#eaf1fa;--muted:#91a4bc;--blue:#65a9ff;--cyan:#65d4d1;--gold:#e8c47a;--red:#ff8585;--green:#79d6a6}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -20%,#1d3a5e 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,"Noto Sans KR",sans-serif}.wrap{max-width:1180px;margin:auto;padding:28px 22px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#3476c7,#56c6c2);display:grid;place-items:center;font-weight:900;color:white;font-size:19px;box-shadow:0 8px 25px #2461a344}.brand h1{font-size:19px;margin:0;letter-spacing:-.4px}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:#77879b}.dot.live{background:var(--green);box-shadow:0 0 12px #79d6a6}.hero{display:flex;justify-content:space-between;align-items:end;margin:0 0 20px;gap:20px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.8px}.hero h2{font-size:30px;line-height:1.2;margin:8px 0}.hero p{color:var(--muted);margin:0;max-width:620px}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#b9cbe0;font-size:12px;white-space:nowrap}.grid{display:grid;grid-template-columns:1.4fr .8fr;gap:18px}.panel{background:linear-gradient(180deg,#14243a,#101c2e);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 35px #0002}.panel h3{font-size:15px;margin:0 0 15px}.preview{height:330px;background:#08111e;border:1px solid #2a405b;border-radius:13px;display:grid;place-items:center;overflow:hidden;position:relative}.preview video{width:100%;height:100%;object-fit:contain;display:none}.empty{text-align:center;padding:20px;color:var(--muted)}.empty .screenicon{font-size:38px;margin-bottom:10px}.empty strong{display:block;color:#dce8f6;font-size:15px;margin-bottom:5px}.preview-tag{position:absolute;left:12px;top:12px;background:#07111dcc;border:1px solid #3b526c;border-radius:7px;padding:5px 8px;font-size:11px;color:#bcd0e6;display:none}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:750;cursor:pointer;font-size:13px;transition:.15s}.btn:disabled{opacity:.4;cursor:not-allowed}.primary{background:linear-gradient(135deg,#438ce0,#3976c5);color:white;box-shadow:0 7px 18px #347bc044}.secondary{background:#20334c;color:#dce9f8;border:1px solid #38516e}.danger{background:#492b37;color:#ffb5b5;border:1px solid #75414c}.hint{color:var(--muted);font-size:12px;margin:12px 0 0}.side{display:flex;flex-direction:column;gap:18px}.metric{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric div{padding:13px;border:1px solid var(--line);background:#0e1a2b;border-radius:12px}.metric small{color:var(--muted);display:block;font-size:11px}.metric b{font-size:22px;display:block;margin-top:4px;font-variant-numeric:tabular-nums}.bar{height:6px;background:#263b53;border-radius:8px;overflow:hidden;margin-top:12px}.bar span{height:100%;display:block;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0%;transition:width .3s}.feed{min-height:140px}.feedline{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #26384d;font-size:12px}.feedline:last-child{border:0}.time{color:var(--cyan);white-space:nowrap;font-variant-numeric:tabular-nums}.muted{color:var(--muted)}.results{margin-top:18px}.results-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:15px}.results-head h3{margin:0}.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.result-card{padding:15px;border-radius:12px;background:#0d1929;border:1px solid var(--line);min-height:112px}.result-card small{color:var(--muted);font-size:11px}.result-card b{display:block;margin:7px 0;font-size:15px}.result-card p{color:#a9bbd0;font-size:12px;margin:0}.full{grid-column:1/-1}.result-card label{display:block;color:var(--muted);font-size:12px;margin-top:8px}.result-card input{width:100%;margin-top:3px;padding:7px;border-radius:7px;border:1px solid var(--line);background:#091525;color:var(--text)}.notice{margin-top:18px;padding:13px 15px;background:#18283b;border:1px solid #334b65;border-radius:12px;color:#a9bfd7;font-size:12px}.notice strong{color:#e3edf8}.hidden{display:none!important}footer{text-align:center;color:#637891;font-size:11px;margin-top:25px}@media(max-width:800px){.grid{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column}.result-grid{grid-template-columns:1fr 1fr}.preview{height:250px}}@media(max-width:500px){.wrap{padding:20px 13px 40px}.result-grid{grid-template-columns:1fr}.top{align-items:flex-start}.pill{display:none}.hero h2{font-size:25px}}
 </style>
 </head>
 <body><main class="wrap">
@@ -13,23 +13,176 @@
 <div class="grid"><section class="panel"><h3>01 · 게임 화면</h3><div class="preview"><div id="empty" class="empty"><div class="screenicon">▣</div><strong>분석할 게임 화면을 연결해 주세요</strong><span>분석 시작을 누른 뒤 게임 창 또는 전체 화면을 선택해 주세요.</span></div><video id="video" autoplay muted playsinline></video><span id="previewTag" class="preview-tag">화면 연결됨</span></div><div class="controls"><button id="startBtn" class="btn primary">▶ 분석 시작</button><button id="stopBtn" class="btn danger" disabled>■ 분석 종료</button><button id="resetBtn" class="btn secondary">초기화</button></div><p class="hint">화면 공유는 브라우저 권한이 필요합니다. 게임 화면을 선택해야 하며, 브라우저·운영체제에 따라 최소화 시 캡처가 제한될 수 있습니다.</p></section>
 <aside class="side"><section class="panel"><h3>02 · 분석 현황</h3><div class="metric"><div><small>분석 경과 시간</small><b id="elapsed">00:00</b></div><div><small>수집한 화면 수</small><b id="frames">0</b></div><div><small>화면 변화 감지</small><b id="changes">0</b></div><div><small>문자 인식 횟수</small><b id="ocrCount">0</b></div></div><div class="bar"><span id="progress"></span></div><p class="hint" id="phaseText">게임 화면을 연결하면 분석이 시작됩니다.</p></section><section class="panel"><h3>03 · 수집 기록</h3><div id="feed" class="feed"><div class="muted" style="font-size:12px">아직 수집된 기록이 없습니다.</div></div></section></aside></div>
 <section id="results" class="panel results hidden"><div class="results-head"><h3>04 · 플레이 분석 보고서</h3><span class="pill" id="reportDate">분석 완료</span></div><div id="resultGrid" class="result-grid"></div><div class="controls"><button class="btn secondary" id="downloadBtn">↓ 분석 데이터 저장</button></div></section>
+<section class="panel results">
+<h3>05 · 게임 지식베이스</h3>
+<p class="hint">설계안의 공략 영역을 분석 기준으로 정리했습니다. 실제 병종/전투 데이터와 출처가 등록되기 전에는 확정 규칙으로 사용하지 않습니다.</p>
+<div id="knowledgeGrid" class="result-grid"></div>
+</section>
+<section class="panel results">
+<h3>06 · 원딜 제련 후보 비교</h3>
+<p class="hint">후보별 수치를 입력하면 제련 스탯 50% 반영 조건으로 단순 합계를 비교합니다. 실제 피해 공식이나 최적 제련 추천 기능은 아직 검증되지 않았습니다.</p>
+<div class="result-grid">
+<div class="result-card"><b>후보 A</b>
+<label>공격력 <input id="a_atk" type="number" value="0" step="0.1"></label>
+<label>치명타 <input id="a_crit" type="number" value="0" step="0.1"></label>
+<label>관통 <input id="a_penetration" type="number" value="0" step="0.1"></label>
+<label>피해 증가 <input id="a_damage" type="number" value="0" step="0.1"></label></div>
+<div class="result-card"><b>후보 B</b>
+<label>공격력 <input id="b_atk" type="number" value="0" step="0.1"></label>
+<label>치명타 <input id="b_crit" type="number" value="0" step="0.1"></label>
+<label>관통 <input id="b_penetration" type="number" value="0" step="0.1"></label>
+<label>피해 증가 <input id="b_damage" type="number" value="0" step="0.1"></label></div>
+</div>
+<div class="controls"><button id="forgeCompare" class="btn secondary">후보 비교</button></div>
+<p id="forgeResult" class="hint">수치를 입력하고 후보 비교를 눌러 주세요.</p><p id="forgeDetail" class="hint"></p>
+</section>
 <div class="notice"><strong>분석 범위 안내</strong> · 현재 버전은 브라우저에서 화면과 문자 인식 결과, 화면 변화량을 수집하는 초기 시제품입니다. 게임 내부 데이터에 직접 접근하지 않으므로 자원·전투·재사용 대기시간 등을 자동으로 확정 판독하지 않습니다. 실제 게임별 전략 분석을 위해서는 화면 구성 인식 규칙과 검증된 학습 자료가 추가되어야 합니다.</div>
 <footer>9만 에이커 인공지능 게임 분석 웹페이지 · 초기 실행 시제품</footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <script>
-const $=id=>document.getElementById(id);let stream=null,active=false,startAt=0,frameTimer=null,clockTimer=null,ocrBusy=false,lastHash=null,lastOcrAt=0,events=[],frameCount=0,changeCount=0,ocrTexts=[],sessionData=null,worker=null;
-const video=$('video'),canvas=document.createElement('canvas'),ctx=canvas.getContext('2d',{willReadFrequently:true});
-function stamp(){return new Date().toLocaleTimeString('ko-KR',{hour12:false})}function log(msg){const d=document.createElement('div');d.className='feedline';const t=document.createElement('span');t.className='time';t.textContent=stamp();const m=document.createElement('span');m.textContent=msg;d.append(t,m);$('feed').prepend(d);events.push({time:new Date().toISOString(),message:msg})}
+'use strict';
+const $=id=>document.getElementById(id);
+const video=$('video'), canvas=document.createElement('canvas'), ctx=canvas.getContext('2d',{willReadFrequently:true});
+let stream=null,active=false,startAt=0,clockTimer=null,frameHandle=null,frameMode='rvfc';
+let frameCount=0,changeCount=0,ocrCount=0,lastHash=null,lastMediaTime=null,lastOcrAt=0,ocrBusy=false,ocrWorker=null;
+let events=[],ocrTexts=[],frameStats=[],sessionData=null,processing=false,missedFrames=0,previousFrameWall=0;
+const KB=[
+ ['병사/병종 도감','병종·기본 능력·전용무기·레벨·패시브','화면 식별 후 역할과 상성 평가','공략 자료 등록 필요'],
+ ['병사 조합/진형','5부대 편성·탱커/딜러 비율·배치·타일 점유','아군/적군 배치와 실제 교전 위치 비교','2탱커+3딜러는 영상 속 기본 예시일 뿐 정답 아님'],
+ ['전투 메커니즘','공격 방향·사거리·피해 감소·보호막·분노','전투 흐름과 상태 변화 연결','게임 내 실측 검증 필요'],
+ ['지도/영지/거점','지도 격자·소유 경계·자원지·경로·휴전','점령·방어·경로와 타이밍 평가','시즌/패치 확인 필요'],
+ ['게임 모드/서버','보호/일반 모드·도시섭/시골섭·초보자 서버','모드에 맞춰 분석 조건 선택','현재 화면에서 자동 확정하지 않음'],
+ ['성장/운영','초반 건물·자원·대장간·성장 우선순위','초반 운영 및 자원 낭비 분석','공략 출처/작성일 필요'],
+ ['장비/제련','전용무기·제련 스탯·장비 후보·빌드','보유 후보 비교 및 추천 보조','계산 공식 미검증'],
+ ['개인 공략/커뮤니티 팁','작성자 경험·적용 랭크/서버/상황','공식 규칙과 구분해 참고 의견 표시','커뮤니티 의견']
+];
+function nowISO(){return new Date().toISOString()}
+function elapsed(){const s=Math.max(0,Math.floor((performance.now()-startAt)/1000));$('elapsed').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
 function setStatus(on,label){$('statusDot').classList.toggle('live',on);$('statusText').textContent=label}
-function elapsed(){let s=Math.max(0,Math.floor((Date.now()-startAt)/1000));$('elapsed').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
-function hashFrame(){const w=32,h=18;const tmp=document.createElement('canvas');tmp.width=w;tmp.height=h;const c=tmp.getContext('2d',{willReadFrequently:true});c.drawImage(video,0,0,w,h);const a=c.getImageData(0,0,w,h).data;let hash=0,step=4;for(let i=0;i<a.length;i+=step)hash=(hash*31+a[i]+a[i+1]+a[i+2])|0;return hash}
-async function sample(){if(!active||video.readyState<2)return;try{frameCount++;$('frames').textContent=frameCount;const h=hashFrame();if(lastHash!==null&&h!==lastHash){changeCount++;$('changes').textContent=changeCount;if(changeCount===1||changeCount%5===0)log('화면 변화 감지 · 누적 '+changeCount+'회')}lastHash=h;
-if(Date.now()-lastOcrAt>12000&&!ocrBusy&&window.Tesseract){lastOcrAt=Date.now();ocrBusy=true;try{canvas.width=video.videoWidth;canvas.height=video.videoHeight;ctx.drawImage(video,0,0);if(!worker)worker=await Tesseract.createWorker('kor+eng',1,{logger:()=>{}});const {data}=await worker.recognize(canvas);const text=(data.text||'').replace(/\s+/g,' ').trim();if(text&&text.length>1){ocrTexts.push({time:new Date().toISOString(),text,confidence:Math.round(data.confidence||0)});$('ocrCount').textContent=ocrTexts.length;log('화면 문자 인식 완료 · '+text.slice(0,58)+(text.length>58?'…':''))}}catch(e){log('문자 인식을 건너뛰었습니다 · 언어 데이터 또는 인터넷 연결을 확인해 주세요')}finally{ocrBusy=false}}
-$('progress').style.width=(Math.min(100,frameCount/300*100))+'%';}catch(e){console.warn(e)}}
-async function start(){try{stream=await navigator.mediaDevices.getDisplayMedia({video:{frameRate:5},audio:false});video.srcObject=stream;await video.play();$('empty').classList.add('hidden');video.style.display='block';$('previewTag').style.display='block';active=true;startAt=Date.now();frameCount=0;changeCount=0;lastHash=null;events=[];ocrTexts=[];$('frames').textContent='0';$('changes').textContent='0';$('ocrCount').textContent='0';$('feed').innerHTML='';$('results').classList.add('hidden');$('startBtn').disabled=true;$('stopBtn').disabled=false;setStatus(true,'분석 중');$('phaseText').textContent='화면과 문자를 일정한 간격으로 수집하고 있습니다.';log('화면 공유 연결 완료 · 분석을 시작합니다');frameTimer=setInterval(sample,2000);clockTimer=setInterval(elapsed,500);stream.getVideoTracks()[0].addEventListener('ended',()=>{if(active)stop('화면 공유가 종료되어 분석을 마무리했습니다.')})}catch(e){if(e.name!=='NotAllowedError')alert('화면 공유를 시작하지 못했습니다: '+e.message);}}
-function stop(reason){if(!active)return;active=false;clearInterval(frameTimer);clearInterval(clockTimer);elapsed();if(stream)stream.getTracks().forEach(t=>t.stop());$('startBtn').disabled=false;$('stopBtn').disabled=true;setStatus(false,'분석 완료');$('phaseText').textContent='수집이 종료되었습니다. 아래 리포트를 확인하세요.';if(reason)log(reason);log('분석 종료 · 결과 보고서를 생성합니다');makeReport();}
-function makeReport(){const duration=Math.max(0,Math.floor((Date.now()-startAt)/1000));const mins=Math.max(1,Math.round(duration/60));const texts=ocrTexts.map(x=>x.text);const merged=texts.join(' ');const nums=(merged.match(/[0-9][0-9,.:%]*/g)||[]).slice(0,30);const confidence=ocrTexts.length?Math.round(ocrTexts.reduce((a,b)=>a+b.confidence,0)/ocrTexts.length):0;const cards=[['플레이 요약',`총 ${Math.floor(duration/60)}분 ${duration%60}초 동안 화면을 관찰했습니다.`,`수집한 화면 수 ${frameCount}개 · 화면 변화 감지 ${changeCount}회`],['화면 변화 감지',`감지된 변화 ${changeCount}회`,`화면 변화 감지는 전략적 행동이나 전투 이벤트와 동일하지 않습니다.`],['문자 인식',`${ocrTexts.length}회 인식 시도 결과`,`평균 문자 인식 신뢰도 ${confidence}% · 문자 인식 횟수는 아래 데이터 파일에 포함됩니다.`],['화면에서 인식한 숫자',nums.length?nums.slice(0,12).join(' · '):'확인된 숫자 없음',nums.length?'화면에서 읽힌 숫자 후보이며 의미는 검증되지 않았습니다.':'게임 화면의 글자 크기와 해상도에 따라 인식되지 않을 수 있습니다.'],['잘한 점과 개선할 점','현재 자동 판정 보류','게임별 화면 구성과 행동 규칙이 아직 등록되지 않아 플레이 성과를 단정하지 않습니다.'],['다음 개발 단계','게임 UI 분석 규칙 등록 필요','자원·병력·건설·연구 등 실제 화면 요소를 정의하면 상세 전략 분석으로 확장할 수 있습니다.']];$('resultGrid').innerHTML='';for(const [a,b,c] of cards){const d=document.createElement('div');d.className='result-card';const s=document.createElement('small');s.textContent=a;const strong=document.createElement('b');strong.textContent=b;const p=document.createElement('p');p.textContent=c;d.append(s,strong,p);$('resultGrid').append(d)}sessionData={project:'9만 에이커 인공지능 게임 분석',createdAt:new Date().toISOString(),durationSeconds:duration,frames:frameCount,screenChanges:changeCount,ocrCount:ocrTexts.length,ocrAverageConfidence:confidence,ocr:ocrTexts,events,limitations:'화면 관찰 기반 초기 시제품입니다. 게임 상태 판독 및 전략 자동 평가는 아직 구현되지 않았습니다.'};$('reportDate').textContent=new Date().toLocaleString('ko-KR');$('results').classList.remove('hidden');$('results').scrollIntoView({behavior:'smooth',block:'start'})}
-$('startBtn').onclick=start;$('stopBtn').onclick=()=>stop();$('resetBtn').onclick=()=>{if(active)stop();video.srcObject=null;video.style.display='none';$('previewTag').style.display='none';$('empty').classList.remove('hidden');$('elapsed').textContent='00:00';$('frames').textContent='0';$('changes').textContent='0';$('ocrCount').textContent='0';$('progress').style.width='0%';$('feed').innerHTML='<div class="muted" style="font-size:12px">아직 수집된 기록이 없습니다.</div>';$('results').classList.add('hidden');setStatus(false,'대기 중');$('phaseText').textContent='게임 화면을 연결하면 분석이 시작됩니다.';sessionData=null};$('downloadBtn').onclick=()=>{if(!sessionData)return;const blob=new Blob([JSON.stringify(sessionData,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='9man-acres-analysis-'+Date.now()+'.json';a.click();URL.revokeObjectURL(a.href)};
-if(!navigator.mediaDevices?.getDisplayMedia){$('startBtn').disabled=true;$('phaseText').textContent='이 브라우저는 화면 공유 API를 지원하지 않습니다. 최신 Chrome 또는 Edge를 사용하세요.'}
+function log(msg,type='정보',time=nowISO(),frame=frameCount){
+ const d=document.createElement('div');d.className='feedline';
+ const t=document.createElement('span');t.className='time';t.textContent=new Date(time).toLocaleTimeString('ko-KR',{hour12:false});
+ const m=document.createElement('span');m.textContent=msg;$('feed').prepend(d);d.append(t,m);
+ events.push({event_id:events.length+1,frame_id:frame,timestamp:time,type,message:msg});
+}
+function hashFrame(){
+ const w=48,h=32;const tmp=document.createElement('canvas');tmp.width=w;tmp.height=h;
+ const c=tmp.getContext('2d',{willReadFrequently:true});c.drawImage(video,0,0,w,h);
+ const data=c.getImageData(0,0,w,h).data;let hash=2166136261;
+ for(let i=0;i<data.length;i+=16){hash^=data[i];hash=Math.imul(hash,16777619);hash^=data[i+1];hash=Math.imul(hash,16777619);hash^=data[i+2];hash=Math.imul(hash,16777619)}
+ return hash>>>0;
+}
+function frameLoop(now,metadata){
+ if(!active)return;
+ if(video.readyState>=2&&video.videoWidth){
+  const mediaTime=metadata?.mediaTime??video.currentTime;
+  const interval=lastMediaTime===null?0:mediaTime-lastMediaTime;
+  const expected=1/30;
+  if(interval>expected*1.8)missedFrames+=Math.max(1,Math.round(interval/expected)-1);
+  lastMediaTime=mediaTime;frameCount++;
+  const h=hashFrame(),changed=lastHash!==null&&h!==lastHash;
+  if(changed){
+   changeCount++;const ts=nowISO();
+   const event={frame_id:frameCount,timestamp:ts,media_time:mediaTime,type:'화면 변화',change_index:changeCount};
+   frameStats.push(event);
+   if(changeCount===1||changeCount%3===0)log('화면 변화 감지 · '+changeCount+'회', '화면 변화',ts,frameCount);
+   if(Date.now()-lastOcrAt>1200&&!ocrBusy)runOCR(ts,frameCount);
+  }
+  lastHash=h;
+  $('frames').textContent=frameCount.toLocaleString('ko-KR');
+  $('changes').textContent=changeCount.toLocaleString('ko-KR');
+  $('progress').style.width=(frameCount%300/300*100)+'%';
+  if(frameCount%30===0)frameStats.push({frame_id:frameCount,timestamp:nowISO(),media_time:mediaTime,type:'프레임 체크포인트'});
+ }
+ if(frameMode==='rvfc'&&video.requestVideoFrameCallback)frameHandle=video.requestVideoFrameCallback(frameLoop);
+ else frameHandle=requestAnimationFrame(t=>frameLoop(t,null));
+}
+async function runOCR(ts,frameId){
+ if(!window.Tesseract||ocrBusy)return;ocrBusy=true;lastOcrAt=Date.now();
+ try{
+  canvas.width=video.videoWidth;canvas.height=video.videoHeight;ctx.drawImage(video,0,0);
+  if(!ocrWorker)ocrWorker=await Tesseract.createWorker('kor+eng',1,{logger:()=>{}});
+  const {data}=await ocrWorker.recognize(canvas);
+  const text=(data.text||'').replace(/\s+/g,' ').trim();
+  if(text.length>1){
+   const item={frame_id:frameId,timestamp:ts,text,confidence:Math.round(data.confidence||0)};
+   ocrTexts.push(item);ocrCount++;$('ocrCount').textContent=ocrCount;
+   log('변화 화면 OCR 완료 · '+text.slice(0,70)+(text.length>70?'…':''),'OCR',ts,frameId);
+   const lower=text.toLowerCase();
+   let screen='화면 종류 미분류';
+   if(/지도|영지|거점|자원지/.test(text))screen='지도/영지 화면';
+   else if(/병사|병종|부대|편성|진형/.test(text))screen='병종/편성 화면';
+   else if(/장비|제련|대장간|옵션/.test(text))screen='장비/제련 화면';
+   else if(/전투|공격|피해|승리|패배/.test(text))screen='전투/결과 화면';
+   else if(/설정|메뉴|랭크|공략/.test(text))screen='메뉴/공략 화면';
+   item.screen_class=screen;
+  }
+ }catch(e){log('OCR 처리 실패 · '+(e.message||'인식 오류'),'오류',ts,frameId)}
+ finally{ocrBusy=false}
+}
+async function start(){
+ try{
+  if(!navigator.mediaDevices?.getDisplayMedia)throw new Error('이 브라우저는 화면 공유 API를 지원하지 않습니다.');
+  stream=await navigator.mediaDevices.getDisplayMedia({video:{frameRate:{ideal:30,max:60}},audio:false});
+  video.srcObject=stream;await video.play();
+  $('empty').classList.add('hidden');video.style.display='block';$('previewTag').style.display='block';
+  active=true;startAt=performance.now();frameCount=changeCount=ocrCount=missedFrames=0;lastHash=null;lastMediaTime=null;lastOcrAt=0;
+  events=[];ocrTexts=[];frameStats=[];sessionData=null;
+  ['frames','changes','ocrCount'].forEach(id=>$(id).textContent='0');$('feed').innerHTML='';
+  $('results').classList.add('hidden');$('startBtn').disabled=true;$('stopBtn').disabled=false;
+  setStatus(true,'연속 분석 중');$('phaseText').textContent='브라우저가 제공하는 모든 비디오 프레임을 순차 감지하고 있습니다.';
+  log('화면 공유 연결 · 연속 프레임 분석 시작');
+  frameMode=video.requestVideoFrameCallback?'rvfc':'raf-fallback';
+  if(frameMode==='rvfc')frameHandle=video.requestVideoFrameCallback(frameLoop);else frameHandle=requestAnimationFrame(t=>frameLoop(t,null));
+  clockTimer=setInterval(elapsed,500);
+  stream.getVideoTracks()[0].addEventListener('ended',()=>{if(active)stop('화면 공유가 종료되어 분석을 마무리했습니다.')});
+ }catch(e){if(e.name!=='NotAllowedError')alert('화면 공유를 시작하지 못했습니다: '+e.message)}
+}
+function stop(reason){
+ if(!active)return;active=false;
+ if(frameMode==='rvfc'&&video.cancelVideoFrameCallback&&frameHandle!==null)video.cancelVideoFrameCallback(frameHandle);
+ else if(frameHandle!==null)cancelAnimationFrame(frameHandle);
+ clearInterval(clockTimer);elapsed();
+ if(stream)stream.getTracks().forEach(t=>t.stop());
+ $('startBtn').disabled=false;$('stopBtn').disabled=true;setStatus(false,'분석 완료');
+ $('phaseText').textContent='연속 수집이 종료되었습니다. 핵심 요약과 상세 타임라인을 확인하세요.';
+ if(reason)log(reason);log('분석 종료 · 구조화된 분석 데이터 생성');
+ makeReport();
+}
+function makeReport(){
+ const duration=Math.max(0,Math.floor((performance.now()-startAt)/1000));
+ const avg=ocrTexts.length?Math.round(ocrTexts.reduce((a,b)=>a+b.confidence,0)/ocrTexts.length):0;
+ const screens={};ocrTexts.forEach(x=>{const k=x.screen_class||'미분류';screens[k]=(screens[k]||0)+1});
+ const cards=[
+ ['플레이 관찰 시간',`${Math.floor(duration/60)}분 ${duration%60}초`,`브라우저 비디오 프레임 콜백 기반 연속 처리`],
+ ['프레임 처리',`${frameCount.toLocaleString()} 프레임`,`추정 누락 프레임 ${missedFrames.toLocaleString()}개 · 실제 누락은 캡처 FPS와 브라우저 상태에 영향받음`],
+ ['화면 변화',`${changeCount.toLocaleString()}회`,`변화 감지는 전술 이벤트의 확정 판정이 아닙니다.`],
+ ['문자 인식',`${ocrCount}회`,`평균 OCR 신뢰도 ${avg}% · 변화가 감지된 화면에서 제한적으로 실행`],
+ ['화면 분류',Object.keys(screens).length?Object.entries(screens).map(([k,v])=>`${k} ${v}`).join(' / '):'판독 데이터 없음','OCR 텍스트 규칙 기반 임시 분류이며 게임 상태 확정이 아닙니다.'],
+ ['전략 평가','근거 부족으로 자동 판정 보류','게임 UI/병종/전투 규칙의 검증된 데이터가 등록되면 확장할 수 있습니다.']
+ ];
+ $('resultGrid').innerHTML='';
+ for(const [a,b,c] of cards){const d=document.createElement('div');d.className='result-card';const s=document.createElement('small');s.textContent=a;const strong=document.createElement('b');strong.textContent=b;const p=document.createElement('p');p.textContent=c;d.append(s,strong,p);$('resultGrid').append(d)}
+ sessionData={schema_version:'2.0-draft',project:'9만 에이커 무료 게임 코치',created_at:nowISO(),duration_seconds:duration,capture:{method:frameMode,requested_fps:30,processed_video_frames:frameCount,estimated_missing_frames:missedFrames,screen_changes:changeCount},ocr:{count:ocrCount,average_confidence:avg,records:ocrTexts},timeline:events,frame_checkpoints:frameStats,knowledge_base:KB.map(x=>({domain:x[0],stored_fields:x[1],analysis_use:x[2],status:x[3]})),limitations:['브라우저가 전달한 프레임 기준이며 OS/브라우저가 전달하지 않은 프레임까지 보장하지 않음','OCR/화면 분류는 초기 규칙 기반이며 실제 게임 상태 판독은 미구현','원딜 제련의 실제 피해 공식은 영상에 공개되지 않아 수치 추천을 수행하지 않음']};
+ $('reportDate').textContent=new Date().toLocaleString('ko-KR');$('results').classList.remove('hidden');$('results').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function renderKB(){
+ const target=document.getElementById('knowledgeGrid');if(!target)return;
+ target.innerHTML='';KB.forEach(row=>{const d=document.createElement('div');d.className='result-card';const s=document.createElement('small');s.textContent=row[0];const b=document.createElement('b');b.textContent=row[1];const p=document.createElement('p');p.textContent=row[2]+' · '+row[3];d.append(s,b,p);target.append(d)});
+}
+function compareForge(){
+ const fields=['atk','crit','penetration','damage'];const names={atk:'공격력',crit:'치명타',penetration:'관통',damage:'피해 증가'};
+ const a={},b={};fields.forEach(k=>{a[k]=Number($('a_'+k).value)||0;b[k]=Number($('b_'+k).value)||0});
+ const score=x=>fields.reduce((s,k)=>s+x[k]*0.5,0);
+ const sa=score(a),sb=score(b);
+ $('forgeResult').textContent=`후보 A 환산 합계 ${sa.toFixed(2)} · 후보 B 환산 합계 ${sb.toFixed(2)} · 단순 스탯 합산 기준 ${sa===sb?'동률':sa>sb?'A 우세':'B 우세'}`;
+ $('forgeDetail').textContent='제련 스탯 50% 반영이라는 설계안의 조건만 적용한 단순 비교입니다. 병종별 피해 공식·금사슬 확률·난전 비중은 검증되지 않아 실제 피해량이나 최적 빌드라고 주장하지 않습니다.';
+}
+$('startBtn').onclick=start;$('stopBtn').onclick=()=>stop();
+$('resetBtn').onclick=()=>{if(active)stop();video.srcObject=null;video.style.display='none';$('previewTag').style.display='none';$('empty').classList.remove('hidden');$('elapsed').textContent='00:00';['frames','changes','ocrCount'].forEach(id=>$(id).textContent='0');$('progress').style.width='0%';$('feed').innerHTML='<div class="muted" style="font-size:12px">아직 수집된 기록이 없습니다.</div>';$('results').classList.add('hidden');setStatus(false,'대기 중');$('phaseText').textContent='게임 화면을 연결하면 분석이 시작됩니다.';sessionData=null;events=[];ocrTexts=[];frameStats=[]};
+$('downloadBtn').onclick=()=>{if(!sessionData)return;const blob=new Blob([JSON.stringify(sessionData,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='9man-acres-analysis-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('forgeCompare')?.addEventListener('click',compareForge);
+if(!navigator.mediaDevices?.getDisplayMedia){$('startBtn').disabled=true;$('phaseText').textContent='최신 Chrome 또는 Edge에서 HTTPS로 접속해 주세요.'}
+renderKB();
 </script></body></html>
