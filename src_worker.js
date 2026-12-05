@@ -13,9 +13,13 @@ export default {
     if (url.pathname === "/api/status") {
       return Response.json({
         service: "9만 에이커 인공지능 게임 분석실",
+        version: "4.0.0",
         status: "정상 작동",
         runtime: "Cloudflare Workers",
-        screenAnalysis: "브라우저에서 실행"
+        screenAnalysis: "브라우저에서 실행",
+        recordedVideoAnalysis: true,
+        adaptiveLearning: "브라우저 로컬 저장소",
+        uploadsOriginalVideo: false
       }, {
         headers: {
           "Cache-Control": "no-store",
