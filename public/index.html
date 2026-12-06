@@ -39,7 +39,7 @@ const LEARNING_KEY='9man-acres-adaptive-learning-v1';
 const DEVICE_KEY='9man-acres-device-id-v1';
 let deviceId=localStorage.getItem(DEVICE_KEY);
 if(!deviceId){deviceId=(crypto.randomUUID?crypto.randomUUID():('xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==='x'?r:(r&3|8)).toString(16)})));localStorage.setItem(DEVICE_KEY,deviceId);}
-let sharedLearningState=emptyLearningState(),sharedReady=false,syncTimer=null,syncBusy=false;
+let sharedLearningState=emptyLearningState(),sharedReady=false,syncTimer=null,syncBusy=false,syncPending=false,contributingDevices=0;
 const SCREEN_TYPES=['지도/영지 화면','병종/편성 화면','정보/상세 화면','전투/결과 화면','메뉴/공략 화면','화면 종류 미분류'];
 const STOP_WORDS=new Set(['그리고','하지만','입니다','하세요','확인','선택','취소','닫기','열기','사용','현재','레벨','공격','피해','대상','자신','최대','획득','증가','감소']);
 function emptyLearningState(){return {schema_version:1,observations:0,sessions:0,corrections:0,screenCounts:{},provisional:{},autoRules:{},userRules:{},transitions:{},lastUpdated:null};}
@@ -59,17 +59,17 @@ function combinedLearningState(){
 }
 function setSyncStatus(message,ok=false){const el=$('sharedSyncStatus');if(el){el.textContent=message;el.style.color=ok?'var(--green)':'var(--muted)';}}
 async function syncSharedLearning(){
- if(syncBusy)return;syncBusy=true;
+ if(syncBusy){syncPending=true;return;}syncBusy=true;
  try{const response=await fetch('/api/learning/sync',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({device_id:deviceId,learning_state:learningState})});
   if(!response.ok){const e=await response.json().catch(()=>({}));throw new Error(e.message||e.error||'공통 저장소에 연결할 수 없습니다.');}
-  const data=await response.json();sharedLearningState=data.shared_state||emptyLearningState();sharedReady=true;setSyncStatus('공통 저장소 연결됨 · 다른 기기의 학습 데이터와 통합 중',true);renderLearningPanel();
+  const data=await response.json();sharedLearningState=data.shared_state||emptyLearningState();contributingDevices=Number(data.contributing_devices)||0;sharedReady=true;setSyncStatus(`공통 저장소 연결됨 · 다른 기기 ${contributingDevices.toLocaleString('ko-KR')}대의 학습과 통합`,true);renderLearningPanel();
  }catch(e){setSyncStatus('공통 저장소 연결 실패 · 이 기기에는 임시 저장 중 ('+e.message+')');}
- finally{syncBusy=false;}
+ finally{syncBusy=false;if(syncPending){syncPending=false;clearTimeout(syncTimer);syncTimer=setTimeout(syncSharedLearning,250);}}
 }
-function scheduleSharedSync(){clearTimeout(syncTimer);syncTimer=setTimeout(syncSharedLearning,1200);}
+function scheduleSharedSync(){clearTimeout(syncTimer);syncTimer=setTimeout(syncSharedLearning,10000);}
 async function loadSharedLearning(){
  try{const response=await fetch('/api/learning/shared?device_id='+encodeURIComponent(deviceId));if(!response.ok){const e=await response.json().catch(()=>({}));throw new Error(e.message||e.error||'D1 연결 설정 필요');}
-  const data=await response.json();sharedLearningState=data.shared_state||emptyLearningState();sharedReady=true;setSyncStatus('공통 저장소 연결됨 · 다른 기기의 학습 데이터 불러옴',true);renderLearningPanel();await syncSharedLearning();
+  const data=await response.json();sharedLearningState=data.shared_state||emptyLearningState();contributingDevices=Number(data.contributing_devices)||0;sharedReady=true;setSyncStatus(`공통 저장소 연결됨 · 다른 기기 ${contributingDevices.toLocaleString('ko-KR')}대의 학습 데이터 불러옴`,true);renderLearningPanel();await syncSharedLearning();
  }catch(e){setSyncStatus('공통 저장소 미연결 · Cloudflare D1 설정 필요 ('+e.message+')');}
 }
 function saveLearningState(){learningState.lastUpdated=nowISO();try{localStorage.setItem(LEARNING_KEY,JSON.stringify(learningState));scheduleSharedSync();}catch(e){log('학습 데이터 저장 공간 부족 · 백업을 내려받아 주세요.','경고');}}
@@ -111,7 +111,7 @@ function renderLearningPanel(){
  const metrics=$('learningMetrics');if(!metrics)return;
  const knowledge=combinedLearningState();const totalRules=Object.keys(knowledge.autoRules).length,confirmed=Object.keys(knowledge.userRules).length;
  metrics.innerHTML='';
- [['공통 누적 관찰',knowledge.observations],['공통 자동 규칙',totalRules],['사용자 교정 규칙',confirmed],['교정 횟수',knowledge.corrections],['분석 세션',knowledge.sessions]].forEach(([label,value])=>{
+ [['공통 누적 관찰',knowledge.observations],['공통 자동 규칙',totalRules],['사용자 교정 규칙',confirmed],['교정 횟수',knowledge.corrections],['분석 세션',knowledge.sessions],['다른 기기 참여',contributingDevices]].forEach(([label,value])=>{
   const box=document.createElement('div'),small=document.createElement('small'),b=document.createElement('b');
   small.textContent=label;b.textContent=Number(value).toLocaleString('ko-KR');box.append(small,b);metrics.append(box);
  });
