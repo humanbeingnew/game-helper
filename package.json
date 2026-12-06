@@ -1,12 +1,13 @@
 {
-  "name": "9man-acres-ai-worker",
+  "name": "9man-acres-game-coach",
   "private": true,
-  "version": "6.1.0",
+  "version": "7.0.0",
   "scripts": {
-    "deploy": "wrangler deploy",
     "dev": "wrangler dev",
-    "db:migrate:remote": "wrangler d1 execute 9man-acres-shared-learning --remote --file=./migrations/0001_device_learning.sql",
-    "db:migrate:remote:002": "wrangler d1 execute 9man-acres-shared-learning --remote --file=./migrations/0002_api_rate_limits.sql"
+    "deploy": "wrangler deploy",
+    "db:migrate:remote:002": "wrangler d1 execute 9man-acres-shared-learning --remote --file=./migrations/0002_api_rate_limits.sql",
+    "db:migrate:remote:003": "wrangler d1 execute 9man-acres-shared-learning --remote --file=./migrations/0003_normalized_learning.sql",
+    "test:local": "python tests/verify_release.py"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
